@@ -1,0 +1,6 @@
+[00:00:03.091] Server  LOG      ✓ Ready in 2.7s
+[00:00:27.382] Server  LOG      ○ Compiling / ...
+[00:00:28.999] Server  ERROR   redux-persist failed to create sync storage. falling back to noop storage.
+[00:00:29.463] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:29.843] Browser ERROR   React does not recognize the `%s` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `%s` instead. If you accidentally passed it from a parent component, remove it from the DOM element. asChild aschild
+[00:00:29.985] Browser WARN    Image with src "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
